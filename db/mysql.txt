@@ -1,0 +1,7 @@
+CREATE TABLE employees (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    email_id VARCHAR(255) NOT NULL UNIQUE,
+    first_name VARCHAR(255),
+    last_name VARCHAR(255),
+    PRIMARY KEY (id)
+);
